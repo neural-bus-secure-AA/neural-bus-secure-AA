@@ -18,15 +18,5 @@
 
 ### 🚀 Quick Start
 
-```bash
-# Clone repository
-git clone https://github.com/neural-bus-secure-AA/neural-bus-secure-AA.git
-
-# Install dependencies
-pnpm install
-
-# Run development server
-pnpm dev
-```
 
 </div>
